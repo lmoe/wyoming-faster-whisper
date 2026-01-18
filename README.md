@@ -1,5 +1,11 @@
 # Wyoming Faster Whisper
 
+This is a small fork which enables CUDA in wyoming-faster-whisper Docker
+
+Uses latest main (18 Jan 2026). I created a PR to merge this into the original repo. Until then you can find my image at lmo3/wyoming-whisper:gpu  
+
+
+
 [Wyoming protocol](https://github.com/rhasspy/wyoming) server for the [faster-whisper](https://github.com/guillaumekln/faster-whisper/) speech to text system.
 
 ## Home Assistant Add-on
